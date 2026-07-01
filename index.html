@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dra. Thais Burity — Endocrinologia</title>
+  <meta name="description" content="Endocrinologia responsável com Dra. Thais Burity. Emagrecimento, reposição hormonal e preenchimento glúteo. Agende sua consulta.">
+  <meta property="og:title" content="Dra. Thais Burity — Endocrinologia">
+  <meta property="og:description" content="Endocrinologia responsável com Dra. Thais Burity. Emagrecimento, reposição hormonal e preenchimento glúteo.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FCF9F5;
+      --fg: #2C1810;
+      --primary: #8B5E3C;
+      --primary-dark: #6B4226;
+      --secondary: #C4956A;
+      --accent: #D4A574;
+      --muted: #7A6B62;
+      --light: #F0E8DE;
+      --cream: #FCF9F5;
+      --white: #FFFFFF;
+      --gold: #C4956A;
+      --font-serif: 'DM Serif Display', serif;
+      --font-body: 'Inter', sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: var(--font-body);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    ::selection {
+      background: var(--secondary);
+      color: #fff;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    @media (min-width: 1024px) {
+      .container {
+        padding: 0 40px;
+      }
+    }
+
+    .eyebrow {
+      display: inline-block;
+      width: fit-content;
+      border-radius: 999px;
+      background: rgba(196, 149, 106, 0.12);
+      color: var(--primary);
+      padding: 6px 16px;
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    h2.section-title {
+      margin-top: 20px;
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: 34px;
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+      color: var(--fg);
+    }
+
+    @media (min-width: 640px) {
+      h2.section-title {
+        font-size: 42px;
+      }
+    }
+
+    .lead {
+      margin-top: 16px;
+      font-size: 16px;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    @media (min-width: 640px) {
+      .lead {
+        font-size: 18px;
+      }
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      border-radius: 999px;
+      padding: 14px 32px;
+      font-size: 15px;
+      font-weight: 600;
+      transition: all 0.25s ease;
+      cursor: pointer;
+      border: none;
+      font-family: var(--font-body);
+    }
+
+    .btn-primary {
+      background: var(--secondary);
+      color: var(--fg);
+    }
+
+    .btn-primary:hover {
+      background: var(--gold);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(196, 149, 106, 0.3);
+    }
+
+    .btn-outline {
+      border: 1.5px solid rgba(44, 24, 16, 0.15);
+      background: transparent;
+      color: var(--fg);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--primary);
+      background: rgba(139, 94, 60, 0.05);
+    }
+
+    .btn-whatsapp {
+      background: #25D366;
+      color: #fff;
+    }
+
+    .btn-whatsapp:hover {
+      background: #1DA851;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.3);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+    }
+
+    .reveal.in {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* HEADER */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 40;
+      background: rgba(252, 249, 245, 0.7);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+      transition: background 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    header.scrolled {
+      background: rgba(252, 249, 245, 0.92);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      box-shadow: 0 1px 8px rgba(0, 0, 0, 0.06);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    @media (min-width: 1024px) {
+      .header-inner {
+        padding: 16px 40px;
+      }
+    }
+
+    .logo-text {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      letter-spacing: -0.01em;
+      color: var(--fg);
+      line-height: 1.2;
+    }
+
+    .logo-text span {
+      display: block;
+      font-family: var(--font-body);
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    nav.desktop-nav {
+      display: none;
+      align-items: center;
+      gap: 32px;
+    }
+
+    @media (min-width: 768px) {
+      nav.desktop-nav {
+        display: flex;
+      }
+    }
+
+    nav.desktop-nav a {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--muted);
+      transition: color 0.2s;
+    }
+
+    nav.desktop-nav a:hover {
+      color: var(--primary);
+    }
+
+    .menu-btn {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 4px;
+    }
+
+    @media (min-width: 768px) {
+      .menu-btn {
+        display: none;
+      }
+    }
+
+    .menu-btn span {
+      display: block;
+      height: 2px;
+      width: 24px;
+      background: var(--fg);
+      border-radius: 2px;
+      transition: transform 0.2s, opacity 0.2s;
+    }
+
+    .menu-btn.open span:nth-child(1) {
+      transform: translateY(8px) rotate(45deg);
+    }
+
+    .menu-btn.open span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .menu-btn.open span:nth-child(3) {
+      transform: translateY(-8px) rotate(-45deg);
+    }
+
+    .mobile-nav {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+    }
+
+    .mobile-nav.open {
+      max-height: 400px;
+    }
+
+    .mobile-nav-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      border-top: 1px solid var(--light);
+      padding: 24px;
+    }
+
+    @media (min-width: 768px) {
+      .mobile-nav {
+        display: none;
+      }
+    }
+
+    .mobile-nav-inner a {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .mobile-nav-inner .btn {
+      align-self: flex-start;
+      margin-top: 8px;
+    }
+
+    /* HERO */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      padding-top: 80px;
+      background: linear-gradient(135deg, var(--cream) 0%, #fff 40%, var(--light) 100%);
+    }
+
+    .hero-grid {
+      display: grid;
+      gap: 48px;
+      align-items: center;
+      padding: 80px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    @media (min-width: 1024px) {
+      .hero-grid {
+        grid-template-columns: 1fr 1fr;
+        padding: 128px 40px;
+      }
+    }
+
+    .hero-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .hero-copy .greeting {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--primary);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .hero-copy h1 {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: 38px;
+      line-height: 1.12;
+      letter-spacing: -0.01em;
+      color: var(--fg);
+    }
+
+    @media (min-width: 640px) {
+      .hero-copy h1 {
+        font-size: 48px;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .hero-copy h1 {
+        font-size: 56px;
+      }
+    }
+
+    .hero-copy h1 span {
+      color: var(--primary);
+      font-style: italic;
+    }
+
+    .hero-copy .subhead {
+      font-size: 16px;
+      color: var(--muted);
+      max-width: 480px;
+    }
+
+    @media (min-width: 640px) {
+      .hero-copy .subhead {
+        font-size: 18px;
+      }
+    }
+
+    .specialty-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 4px;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: rgba(139, 94, 60, 0.08);
+      color: var(--primary);
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    .chip svg {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-top: 8px;
+    }
+
+    .hero-visual {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-visual .photo-frame {
+      position: relative;
+      width: 100%;
+      max-width: 420px;
+      aspect-ratio: 4/5;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+    }
+
+    .hero-visual .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-visual .photo-frame::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(44, 24, 16, 0.15), transparent 50%);
+    }
+
+    .hero-visual .credentials-badge {
+      position: absolute;
+      bottom: -16px;
+      right: -16px;
+      background: var(--white);
+      padding: 16px 20px;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      z-index: 2;
+    }
+
+    .hero-visual .credentials-badge .icon-ring {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--secondary), var(--primary));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      flex-shrink: 0;
+    }
+
+    .hero-visual .credentials-badge .info h4 {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--fg);
+    }
+
+    .hero-visual .credentials-badge .info p {
+      font-size: 11px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    /* trust bar */
+    .trust-bar {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      padding: 48px 0;
+      border-top: 1px solid rgba(44, 24, 16, 0.06);
+      margin-top: 48px;
+    }
+
+    @media (min-width: 480px) {
+      .trust-bar {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .trust-item {
+      text-align: center;
+    }
+
+    .trust-item .number {
+      font-family: var(--font-serif);
+      font-size: 28px;
+      font-weight: 400;
+      color: var(--primary);
+    }
+
+    .trust-item .label {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    /* sections */
+    section {
+      padding: 80px 0;
+    }
+
+    @media (min-width: 768px) {
+      section {
+        padding: 96px 0;
+      }
+    }
+
+    .section-white {
+      background: var(--white);
+    }
+
+    .section-cream {
+      background: var(--cream);
+    }
+
+    .center {
+      text-align: center;
+    }
+
+    .max-w-3 {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    /* about */
+    .about-body {
+      margin-top: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      font-size: 16px;
+      color: var(--muted);
+      max-width: 640px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    @media (min-width: 640px) {
+      .about-body {
+        font-size: 17px;
+      }
+    }
+
+    /* specialties */
+    .spec-grid {
+      margin-top: 48px;
+      display: grid;
+      gap: 24px;
+    }
+
+    @media (min-width: 640px) {
+      .spec-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .spec-card {
+      background: var(--white);
+      border-radius: 20px;
+      padding: 32px 28px;
+      text-align: center;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+      border: 1px solid rgba(44, 24, 16, 0.06);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .spec-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.06);
+    }
+
+    .spec-card .icon-circle {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, rgba(196, 149, 106, 0.2), rgba(139, 94, 60, 0.1));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px;
+    }
+
+    .spec-card .icon-circle svg {
+      width: 28px;
+      height: 28px;
+      color: var(--primary);
+    }
+
+    .spec-card h3 {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 400;
+      color: var(--fg);
+    }
+
+    .spec-card p {
+      margin-top: 10px;
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    /* testimonials */
+    .testi-grid {
+      margin-top: 48px;
+      display: grid;
+      gap: 24px;
+    }
+
+    @media (min-width: 768px) {
+      .testi-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .testi-card {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      border-radius: 20px;
+      background: var(--cream);
+      padding: 32px;
+      border: 1px solid rgba(44, 24, 16, 0.04);
+    }
+
+    .stars {
+      display: flex;
+      gap: 4px;
+      color: #eab308;
+    }
+
+    .testi-card p.text {
+      margin-top: 20px;
+      flex: 1;
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .testi-card p.author {
+      margin-top: 20px;
+      font-weight: 600;
+      font-size: 14px;
+      color: var(--fg);
+    }
+
+    /* location */
+    .location-info {
+      display: grid;
+      gap: 32px;
+      margin-top: 40px;
+    }
+
+    @media (min-width: 768px) {
+      .location-info {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .location-details {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .location-details .detail-row {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+
+    .location-details .detail-row svg {
+      width: 20px;
+      height: 20px;
+      color: var(--primary);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .location-details .detail-row div h4 {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--fg);
+    }
+
+    .location-details .detail-row div p {
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.6;
+      margin-top: 2px;
+    }
+
+    .location-map {
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+      aspect-ratio: 16/9;
+    }
+
+    .location-map iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* instagram */
+    .insta-cta {
+      margin-top: 40px;
+      text-align: center;
+    }
+
+    /* footer */
+    footer {
+      background: var(--fg);
+      padding: 56px 0 32px;
+    }
+
+    .footer-content {
+      display: grid;
+      gap: 40px;
+    }
+
+    @media (min-width: 640px) {
+      .footer-content {
+        grid-template-columns: 2fr 1fr 1fr;
+      }
+    }
+
+    .footer-brand h3 {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 400;
+      color: #fff;
+    }
+
+    .footer-brand p {
+      margin-top: 12px;
+      font-size: 14px;
+      line-height: 1.6;
+      color: rgba(255, 255, 255, 0.55);
+      max-width: 320px;
+    }
+
+    .footer-col h4 {
+      font-size: 13px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #fff;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      margin-top: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .footer-col a {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.55);
+      transition: color 0.2s;
+    }
+
+    .footer-col a:hover {
+      color: var(--secondary);
+    }
+
+    .footer-bottom {
+      margin-top: 48px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding-top: 24px;
+      text-align: center;
+    }
+
+    .footer-bottom p {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.35);
+    }
+
+    /* whatsapp fab */
+    .whatsapp-fab {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 50;
+      height: 56px;
+      width: 56px;
+      border-radius: 50%;
+      background: #25D366;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .whatsapp-fab:hover {
+      transform: scale(1.1);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <a href="#" class="logo-text">
+        Dra. Thais Burity
+        <span>Endocrinologia</span>
+      </a>
+      <nav class="desktop-nav">
+        <a href="#sobre">Sobre</a>
+        <a href="#especialidades">Especialidades</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#localizacao">Localização</a>
+        <a class="btn btn-primary" id="wa-header" target="_blank" rel="noopener noreferrer">Agende sua consulta</a>
+      </nav>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <div class="mobile-nav-inner">
+        <a href="#sobre">Sobre</a>
+        <a href="#especialidades">Especialidades</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#localizacao">Localização</a>
+        <a class="btn btn-primary" id="wa-header-mobile" target="_blank" rel="noopener noreferrer">Agende sua consulta</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="greeting">Dra. Thais Burity • CRM 1087983</span>
+          <h1>Como eu posso <span>te ajudar?</span></h1>
+          <p class="subhead">Endocrinologia responsável, baseada em ciência e acolhimento. Cada paciente é único, e o cuidado também deve ser.</p>
+          <div class="specialty-chips">
+            <span class="chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
+              Emagrecimento
+            </span>
+            <span class="chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              Reposição Hormonal
+            </span>
+            <span class="chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="3"/><path d="M12 22V8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/></svg>
+              Preenchimento Glúteo
+            </span>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-whatsapp" id="wa-hero" target="_blank" rel="noopener noreferrer">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+              </svg>
+              Agendar consulta
+            </a>
+            <a class="btn btn-outline" href="#especialidades">Conheça mais</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="photo-frame">
+            <img src="SaveClip.App_558987482_18528504601020820_7426892268456222162_n.jpg" alt="Dra. Thais Burity">
+          </div>
+          <div class="credentials-badge">
+            <div class="icon-ring">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </div>
+            <div class="info">
+              <h4>CRM 1087983</h4>
+              <p>Endocrinologia</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST BAR -->
+    <div class="container">
+      <div class="trust-bar reveal">
+        <div class="trust-item">
+          <div class="number">+500</div>
+          <div class="label">Pacientes atendidos</div>
+        </div>
+        <div class="trust-item">
+          <div class="number">+8</div>
+          <div class="label">Anos de experiência</div>
+        </div>
+        <div class="trust-item">
+          <div class="number">+300</div>
+          <div class="label">Resultados transformadores</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section-white">
+      <div class="container">
+        <div class="reveal center max-w-3">
+          <span class="eyebrow">Sobre</span>
+          <h2 class="section-title">Cuidado que vai além da estética</h2>
+          <div class="about-body">
+            <p>Acredito que a saúde e a autoestima caminham juntas. Meu objetivo é oferecer um tratamento humanizado, com embasamento científico e escuta ativa — entendendo as necessidades de cada paciente de forma individual.</p>
+            <p>Com formação em Endocrinologia e especializações nas áreas de emagrecimento, reposição hormonal e harmonização glútea, busco transformar vidas com responsabilidade, ética e resultados reais.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESPECIALIDADES -->
+    <section id="especialidades" class="section-cream">
+      <div class="container">
+        <div class="reveal center">
+          <span class="eyebrow">Atuação</span>
+          <h2 class="section-title">Especialidades</h2>
+          <p class="lead max-w-3">Tratamentos personalizados para cada fase da sua vida</p>
+        </div>
+        <div class="spec-grid" id="specGrid"></div>
+      </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section id="depoimentos" class="section-white">
+      <div class="container">
+        <div class="reveal center">
+          <span class="eyebrow">Depoimentos</span>
+          <h2 class="section-title">O que dizem meus pacientes</h2>
+        </div>
+        <div class="testi-grid" id="testiGrid"></div>
+      </div>
+    </section>
+
+    <!-- LOCALIZAÇÃO -->
+    <section id="localizacao" class="section-cream">
+      <div class="container">
+        <div class="reveal center">
+          <span class="eyebrow">Endereço</span>
+          <h2 class="section-title">Onde me encontrar</h2>
+          <p class="lead max-w-3">Agende sua consulta e venha me conhecer pessoalmente</p>
+        </div>
+        <div class="location-info reveal">
+          <div class="location-details">
+            <div class="detail-row">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div>
+                <h4>Endereço</h4>
+                <p>Av. João Cabral de Mello Neto, 850 - Bloco 1, 10º andar<br>Barra da Tijuca, Rio de Janeiro - RJ</p>
+              </div>
+            </div>
+            <div class="detail-row">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+              <div>
+                <h4>CEP</h4>
+                <p>22775-057</p>
+              </div>
+            </div>
+            <div class="detail-row">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <div>
+                <h4>Contato</h4>
+                <p>(21) 99376-2959</p>
+              </div>
+            </div>
+            <div class="detail-row" style="margin-top: 8px;">
+              <a class="btn btn-whatsapp" id="wa-location" target="_blank" rel="noopener noreferrer">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                </svg>
+                Agende pelo WhatsApp
+              </a>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- INSTAGRAM -->
+    <section id="instagram" class="section-white">
+      <div class="container">
+        <div class="reveal center">
+          <span class="eyebrow">Instagram</span>
+          <h2 class="section-title">Acompanhe @dra.thaisburity</h2>
+          <p class="lead max-w-3">Conteúdo sobre saúde, emagrecimento, hormônios e bem-estar</p>
+        </div>
+        <div class="insta-cta">
+          <a class="btn btn-primary" href="https://instagram.com/dra.thaisburity" target="_blank" rel="noopener noreferrer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+            Seguir no Instagram
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="contato">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <h3>Dra. Thais Burity</h3>
+          <p>Endocrinologia responsável com atendimento humanizado. Cuidando de você com ciência e acolhimento.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Redes Sociais</h4>
+          <ul>
+            <li><a href="https://instagram.com/dra.thaisburity" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+              </svg>
+              Instagram
+            </a></li>
+            <li><a id="wa-footer" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+              </svg>
+              WhatsApp
+            </a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Atendimento</h4>
+          <ul>
+            <li><span style="font-size:14px;color:rgba(255,255,255,0.55);">Agende pelo WhatsApp</span></li>
+            <li><span style="font-size:14px;color:rgba(255,255,255,0.55);">Barra da Tijuca, RJ</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Dra. Thais Burity — CRM 1087983. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a class="whatsapp-fab" id="wa-fab" target="_blank" rel="noopener noreferrer" aria-label="Fale pelo WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <script>
+    const WHATSAPP_NUMBER = "5521993762959";
+    const waLink = (msg) => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+
+    const waMsg = "Olá! Vim pelo site e gostaria de agendar uma consulta.";
+    document.getElementById('wa-header').href = waLink(waMsg);
+    document.getElementById('wa-header-mobile').href = waLink(waMsg);
+    document.getElementById('wa-hero').href = waLink("Olá! Vim pelo site e gostaria de agendar uma consulta com a Dra. Thais.");
+    document.getElementById('wa-location').href = waLink(waMsg);
+    document.getElementById('wa-footer').href = waLink(waMsg);
+    document.getElementById('wa-fab').href = waLink(waMsg);
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // mobile menu
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileNav = document.getElementById('mobileNav');
+    menuBtn.addEventListener('click', () => {
+      menuBtn.classList.toggle('open');
+      mobileNav.classList.toggle('open');
+    });
+    mobileNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      menuBtn.classList.remove('open');
+      mobileNav.classList.remove('open');
+    }));
+
+    // specialties
+    const specialties = [
+      {
+        title: "Emagrecimento",
+        desc: "Protocolos personalizados baseados em ciência para perda de peso saudável e sustentável, com acompanhamento próximo e sem dietas radicais.",
+        icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>`
+      },
+      {
+        title: "Reposição Hormonal",
+        desc: "Avaliação completa do perfil hormonal para restaurar o equilíbrio do organismo, melhorando energia, libido, disposição e qualidade de vida.",
+        icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`
+      },
+      {
+        title: "Preenchimento Glúteo",
+        desc: "Procedimento seguro e minimamente invasivo para aumento e modelagem dos glúteos, com resultados naturais e alta satisfação.",
+        icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="3"/><path d="M12 22V8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/></svg>`
+      }
+    ];
+    const specGrid = document.getElementById('specGrid');
+    specialties.forEach((s, i) => {
+      const wrap = document.createElement('div');
+      wrap.className = 'reveal';
+      wrap.style.transitionDelay = `${i * 100}ms`;
+      wrap.innerHTML = `
+        <div class="spec-card">
+          <div class="icon-circle">${s.icon}</div>
+          <h3>${s.title}</h3>
+          <p>${s.desc}</p>
+        </div>`;
+      specGrid.appendChild(wrap);
+    });
+
+    // testimonials
+    const testimonials = [
+      { name: "Mariana L.", text: "A Dra. Thais mudou minha relação com a comida. Em 3 meses de acompanhamento, perdi 8kg sem sofrer e aprendi a me alimentar de verdade. Profissional incrível!", rating: 5 },
+      { name: "Camila S.", text: "Fiz reposição hormonal com ela e os resultados na minha disposição e bem-estar foram extraordinários. Explica tudo com calma, muito atenciosa.", rating: 5 },
+      { name: "Juliana M.", text: "Profissional super competente e humana. O preenchimento glúteo ficou perfeito, resultado natural como eu queria. Recomendo de olhos fechados!", rating: 5 },
+    ];
+    const starSvg = `<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>`;
+    const testiGrid = document.getElementById('testiGrid');
+    testimonials.forEach((t, i) => {
+      const wrap = document.createElement('div');
+      wrap.className = 'reveal';
+      wrap.style.transitionDelay = `${i * 100}ms`;
+      wrap.innerHTML = `
+        <div class="testi-card">
+          <div class="stars">${starSvg.repeat(t.rating)}</div>
+          <p class="text">&ldquo;${t.text}&rdquo;</p>
+          <p class="author">— ${t.name}</p>
+        </div>`;
+      testiGrid.appendChild(wrap);
+    });
+
+    // header scroll
+    const header = document.querySelector('header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    // scroll reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
